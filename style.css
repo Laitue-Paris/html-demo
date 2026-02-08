@@ -1,0 +1,129 @@
+/* TODO: design your profile with CSS */
+@import url(https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swa);
+@import url(https://use.fontawesome.com/releases/v6.1.2/css/all.css);
+
+
+/* TODO: design your profile with CSS */
+body{
+  background-color: #F7F9FC;
+  color: #575F7D;
+  font-size: 17px;
+  font-family: "Lora", sans-serif;
+}
+h1, h2, a{
+  font-weight: 700;
+  font-family: "Roboto", sans-serif;
+}
+h1 {
+  color: #575F7D;
+  font-size: 32px;
+}
+h2 {
+  color: #7ECE90;
+  font-size: 24px;
+}
+a {
+  color: #6B72E1;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+
+/* TODO: design your profile with CSS */
+.container {
+  width: 700px;
+  margin: 24px auto;
+}
+
+
+.card-white {
+  background: white;                         /* White background */
+  padding: 40px;                             /* Internal space */
+  border-radius: 4px;                        /* Small radius */
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);    /* Light shadow */
+  margin: 20px 0;
+}
+
+
+.text-center {
+  text-align: center;
+}
+
+
+.btn-blue {
+  background: #6B72E1;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+
+.btn-blue:hover {
+  background: black;
+}
+
+
+.img-circle {
+  border-radius: 50%;
+}
+
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+
+.list-inline li {
+  display: inline-block;
+  padding: 10px;
+}
+
+
+.list-inline i {
+  font-size: 50px;
+  color: lightgray;
+}
+
+
+.list-inline i:hover {
+  font-size: 45px;
+  color: gray
+}
+
+
+/* TODO: design your profile with CSS */
+#introduction p {
+  margin-bottom: 40px;
+}
+/* TODO: design your profile with CSS */
+
+
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  .container {
+    width: 300px;
+  }
+}
